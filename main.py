@@ -18,6 +18,8 @@ from newspaper import Article
 from readability.readability import Document
 from bs4 import BeautifulSoup
 
+import utils.transport
+import utils.session
 # Configure logging
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
